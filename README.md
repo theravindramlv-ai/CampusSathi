@@ -2,6 +2,8 @@
 
 **Learn Together. Grow Together.**
 
+**Live Demo:** https://campussathi-df9p.onrender.com/
+
 A campus-based peer-learning and collaboration platform built with **Node.js, Express, PostgreSQL (Neon), and vanilla HTML/CSS/JS** — featuring an interactive **Animated Orbital Circle Hub**, **Project Collaboration (with direct WhatsApp chat)**, **Skill Marathons (same-stage peer sprints)**, a **Rule-Based Matching Engine**, and **In-Person Session Scheduling**.
 
 ## Features
